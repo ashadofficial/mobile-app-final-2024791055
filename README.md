@@ -1,6 +1,41 @@
-# Ashad Recipe Explorer
-Student: Ashadullah Md. | ID: 2024791055 | Global IT Engineering
+﻿# Ashad Recipe Explorer
 
-Extract the archive and run `powershell -ExecutionPolicy Bypass -File .\install.ps1` in the extracted folder. This installs into D:\Ashad Recipe Explorer, overwriting matching source files, or creates an Android Flutter project if necessary. Back up existing work first.
+## Student Information
+- Name: Ashadullah Md.
+- Student ID: 2024791055
+- Department: Global IT Engineering
+- University: Kyungsung University
 
-Bangladeshi-first category grid, TheMealDB categories and recipe details, search, persistent favorites, and About. Up to four recipes per category and search. Pork excluded; ingredient screening is not halal certification. Local food photos are AI-generated. Profile uses a default icon. Flutter SDK unavailable here; compile test not performed.
+## Description
+A Flutter recipe application using TheMealDB API, prioritizing Bangladeshi recipes.
+
+## Flutter Version
+Flutter 3.47.7 ΓÇó channel stable ΓÇó https://github.com/flutter/flutter.git
+
+## Features
+- Category grid with images
+- Recipe lists and detailed ingredients and instructions
+- Search and persistent favorites
+- Home, Search and Favorites navigation
+- Loading and error handling
+- Student profile
+
+## How to Run
+Clone the repository, open the project, start an Android emulator and run:
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Screenshots
+| Home | Recipe Details | Profile |
+| --- | --- | --- |
+| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Profile](screenshots/profile.png) |
+
+## Optional Extensions
+No optional bonus extensions are claimed.
+
+## Additional Features
+Bangladeshi-first category grid, ingredient screening, up to four recipes per category and a custom navy blue theme. Ingredient screening is not halal certification. Local food images are AI-generated.
+
